@@ -5,4 +5,4 @@ I'm Piotr, an independent software engineer and designer. I build and run my own
 - [Dirstarter](https://dirstarter.com/?ref=github): A Next.js directory template with built-in payments, SEO and an MCP server for AI agents.
 - [Revinel](https://revinel.com/?ref=github): Sell ad space on your site directly to advertisers and bill on your own Stripe.
 
-I write at [kulpinski.dev](https://kulpinski.dev) and post on [X](https://x.com/piotrkulpinski).
+I write at [piotrkulpinski.com](https://piotrkulpinski.com) and post on [X](https://x.com/piotrkulpinski).
